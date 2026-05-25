@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋, I'm Anette
 
-<!--
-**Deshi11/Deshi11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-Software Developer | Code. Build. Solve.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+-  I am a Software Developer passionate about building modern applications  
+-  Currently improving my skills in full-stack development  
+-  Focused on writing clean, efficient, and scalable code  
+-  Based in Namibia  
+-  Always learning new technologies and improving my craft  
+
+---
+
+##  Tech Stack
+
+### Frontend
+- HTML, CSS, JavaScript
+- React 
+- Vite 
+
+### Backend
+- Node.js 
+
+### Database
+- MySQL
+- PostgreSQL 
+
+### Tools & DevOps
+- Git & GitHub
+- VS Code
+- Docker
+
+
+## 📂 Projects
+
+Here are some of the projects I have worked on:
+
+- **UniTime System** – A web-based timetable management system for students to view and manage class schedules. Built as a school project.
+
+- **Networking & IT Lab Exercises** – Practical exercises including IP addressing, subnetting, and basic network configuration.
+
+- **Web Development Projects** – Small projects built using HTML, CSS, and JavaScript to improve frontend development skills.
+  
+
+👉 More projects coming soon as I continue learning and building.
+
+---
+
+## Contact Me
+- Email: anettendeshihafela@gmail.com    
+
+---
+
+## ⚡ Fun Fact
+I enjoy solving problems with code and turning ideas into real applications.
